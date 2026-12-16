@@ -43,6 +43,7 @@ NOTWITHSTANDING THE FOREGOING LICENSES, THIS SPECIFICATION IS PROVIDED BY OCP "A
 
 **Intel**  
 >john.leung@intel.com  
+>jeff.hilland@hpe.com
 
 **Meta**  
 >patrickw3@fb.com
