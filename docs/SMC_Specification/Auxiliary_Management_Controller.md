@@ -57,12 +57,12 @@ NOTWITHSTANDING THE FOREGOING LICENSES, THIS SPECIFICATION IS PROVIDED BY OCP "A
 ## Reviewers
 The Contributors of this Specification would like to acknowledge the following companies for their feedback:  
 
-Hewlett Packard Enterprise  
-Google  
-Samsung  
-Dell  
-Meta 
-Intel 
+- Hewlett Packard Enterprise  
+- Google  
+- Samsung  
+- Dell  
+- Meta 
+- Intel 
 
 # Compliance with OCP Tenents
 ## Openness
