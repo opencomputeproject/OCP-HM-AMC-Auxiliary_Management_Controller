@@ -38,7 +38,7 @@ NOTWITHSTANDING THE FOREGOING LICENSES, THIS SPECIFICATION IS PROVIDED BY OCP "A
 >Ed Tanous  
 
 **HPE**  
->Jeff Hilland
+>Jeff Hilland   
 >Gregg Shick
 
 **Intel**  
@@ -50,7 +50,7 @@ NOTWITHSTANDING THE FOREGOING LICENSES, THIS SPECIFICATION IS PROVIDED BY OCP "A
 
 **Samsung**  
 >Changho Choi  
->Kyung-keun Lee 
+>Kyung-keun Lee   
 >Bjay Kim  
 >Mike Allison  
 
