@@ -34,25 +34,25 @@ NOTWITHSTANDING THE FOREGOING LICENSES, THIS SPECIFICATION IS PROVIDED BY OCP "A
 ## Contributors
 
 **Google**  
->chadyoshikawa@google.com  
->edtanous@google.com  
+>Chad Yoshikawa  
+>Ed Tanous  
 
 **HPE**  
->jeff.hilland@hpe.com  
->gregg.shick@hpe.com
+>Jeff Hilland
+>Gregg Shick
 
 **Intel**  
->john.leung@intel.com  
->jeff.hilland@hpe.com
+>John Leung  
+>Jeff Hilland
 
 **Meta**  
->patrickw3@fb.com
+>Patrick Williams
 
 **Samsung**  
->changho.c@samsung.com  
->kavin.lee@samsung.com  
->bj20.kim@samsung.com  
->mike.allison@samsung.com  
+>Changho Choi  
+>Kyung-keun Lee 
+>Bjay Kim  
+>Mike Allison  
 
 ## Reviewers
 The Contributors of this Specification would like to acknowledge the following companies for their feedback:  
